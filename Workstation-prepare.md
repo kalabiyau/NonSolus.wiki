@@ -1,4 +1,4 @@
-# Read about and install RVM
+* Read about and install RVM
 btw maintainer of RVM is big SUSE fan
 
 https://rvm.io/
